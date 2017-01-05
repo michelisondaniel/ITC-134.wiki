@@ -4,14 +4,14 @@ Welcome to the ITC-134 wiki!
 
 ## Operating System Components
 
-File Systems
+[[FileSystems]]
 
-Processes
+[[Processes]]
 
-Permissions
+[[Permissions]]
 
-Network
+[[Network]]
 
-Resources
+[[Resources]] CPU, Memory, Disk
 
-Abstractions
+[[Abstractions]] Virutal Hardware
