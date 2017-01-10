@@ -3,6 +3,8 @@
 Android is a Linux based OS
 
 ##Commands
+These are all linux based commands.
+
 Top - displays the list of all running processes
 
 LS - is the command for dir(in relation to windows)
