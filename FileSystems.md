@@ -35,6 +35,7 @@ Directories are the Files and Folders a directory for windows is the the File Ma
 In Windows C:\Program Files   <----- 32bit    32bit Operating Systems can only process up to 4GBs 
            C:\Program Files(x86) These represent the 64 bit and 32 Bit software files. 64Bit Operating systems can run
                                                                                           16x1024^6 GBs of memory.
+![Windows Directory](https://www.ugrad.cs.ubc.ca/~cs219/CourseNotes/Windows/images/explorer.jpg)
 
 In Linux and BSD /lib = library - which allows for applications to talk to the Operating System
                  /bin = binary - this file holds the programs, because programs have been compiled into binary.
