@@ -4,11 +4,15 @@ Root Commands
 
 Windows
 
+C:\
+
 C:\Users\me
 
                          The Difference Is in the Slash
 
-Linus/ios/Android/Mac
+Linux/ios/Android/Mac
+
+/
 
 /Home/me 
 
@@ -21,3 +25,8 @@ The FileSystem is usually mapped to a storage device.
    USB
 
    Network
+
+``` is this option working like it's supposed to for me right now?
+         Lets find out i suppose
+```
+
