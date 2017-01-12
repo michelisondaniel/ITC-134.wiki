@@ -39,6 +39,8 @@ In Windows C:\Program Files   <----- 32bit    32bit Operating Systems can only p
 In Linux and BSD /lib = library - which allows for applications to talk to the Operating System
                  /bin = binary - this file holds the programs, because programs have been compiled into binary.
 
+![Linux Directory](http://3.bp.blogspot.com/-XS_8A-_2Nhw/UDn55S4xXqI/AAAAAAAAAl8/O1Od-rDtVkA/s1600/linux-directory-structure-file-system-structure-explained-with-examples_l.png)
+
 For both (linux and windows) The storage space for programs is a DLL (Dynamic Linking Library) or a Library, 
    the DLL/Library communicate between the programs and OS to allow the programs to run and operate. 
 
