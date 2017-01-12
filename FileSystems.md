@@ -26,8 +26,5 @@ The FileSystem is usually mapped to a storage device.
 
    Network
 
-``` 
-is this option working like it's supposed to for me right now?
-         Lets find out i suppose
-```
+
 
