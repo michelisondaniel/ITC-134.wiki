@@ -27,4 +27,10 @@ The FileSystem is usually mapped to a storage device.
    Network
 
 
+### Class Notes of 1/12/17 
+
+
+
+
+
 
