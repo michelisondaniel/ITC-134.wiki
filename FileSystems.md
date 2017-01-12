@@ -47,6 +47,9 @@ The Library's and DLL's hold information about all programming languages, and th
 
 \logs and /var/log - are the windows and linux temporary program execution space. It is a place for troubleshooting if an application messes up the logs will display what actions a program has executed and potentially help resolve the problem it created. 
 
+^^^^
+These are the place for writing dynamic data
+
 
 
     
