@@ -45,6 +45,8 @@ For both (linux and windows) The storage space for programs is a DLL (Dynamic Li
 The Library's and DLL's hold information about all programming languages, and the programs have directions/pointers
   to help assist the communication process so it doesn't have to search an entire library for the appropriate language. 
 
+\logs and /var/log - are the windows and linux temporary program execution space. It is a place for troubleshooting if an application messes up the logs will display what actions a program has executed and potentially help resolve the problem it created. 
+
 
 
     
