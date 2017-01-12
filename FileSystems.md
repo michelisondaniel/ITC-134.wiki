@@ -42,7 +42,8 @@ In Linux and BSD /lib = library - which allows for applications to talk to the O
 For both (linux and windows) The storage space for programs is a DLL (Dynamic Linking Library) or a Library, 
    the DLL/Library communicate between the programs and OS to allow the programs to run and operate. 
 
-The Library's and DLL's hold information about all programming languages, and the programs have directions/pointers to help assist the communication process so it doesn't have to search an entire library for the appropriate language. 
+The Library's and DLL's hold information about all programming languages, and the programs have directions/pointers
+  to help assist the communication process so it doesn't have to search an entire library for the appropriate language. 
 
 ```
 
