@@ -1,6 +1,6 @@
 # File Systems
 
-Root Commands 
+Roots for File Systems
 
 Windows
 
@@ -28,6 +28,26 @@ The FileSystem is usually mapped to a storage device.
 
 
 ### Class Notes of 1/12/17 
+
+
+Directories are the Files and Folders a directory for windows is the the File Manager.
+```
+In Windows C:\Program Files   <----- 32bit    32bit Operating Systems can only process up to 4GBs 
+           C:\Program Files(x86) These represent the 64 bit and 32 Bit software files. 64Bit Operating systems can run
+                                                                                          16x1024^6 GBs of memory.
+
+In Linux and BSD /lib = library - which allows for applications to talk to the Operating System
+                 /bin = binary - this file holds the programs, because programs have been compiled into binary.
+
+For both (linux and windows) The storage space for programs is a DLL (Dynamic Linking Library) or a Library, 
+   the DLL/Library communicate between the programs and OS to allow the programs to run and operate. 
+
+The Library's and DLL's hold information about all programming languages, and the programs have directions/pointers to help assist the communication process so it doesn't have to search an entire library for the appropriate language. 
+
+```
+
+    
+
 
 
 
