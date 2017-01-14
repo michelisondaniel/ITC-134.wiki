@@ -16,3 +16,7 @@ CD .. - goes back a file directory
 /etc - is a systems settings file directory
 
 su - grants super user access. Allowing access to the root directory and the ability to change user files.
+
+###The Android VM
+
+![Clicking Open virtual machine will allow me to find the file for my android virtual machine](C:\Users\Robin Hood\Pictures\Snipping Tool Class\VMWare updates itc134.PNG)
