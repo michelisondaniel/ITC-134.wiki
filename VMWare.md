@@ -19,4 +19,9 @@ su - grants super user access. Allowing access to the root directory and the abi
 
 ###The Android VM
 
-![Clicking Open virtual machine will allow me to find the file for my android virtual machine](C:\Users\Robin Hood\Pictures\Snipping Tool Class\VMWare updates itc134.PNG)
+In Order to open the virtual android operating system on my home PC, the only necessary tools are a Virtual Machine processing application, such as VMWare workstation and the VMware disk file. Once you have obtained these two critical components of the process it is fairly simple to go on from here. 
+
+![Remember where you saved your VMWare disk file!](http://blogs.vmware.com/workstation/files/2014/09/Workstation-11-Home-Screen-Interface.jpg)
+
+Once the workstation is open find your VMWare disk file after clicking the open virtual machine tab and begin the process of your virtual machine. 
+
