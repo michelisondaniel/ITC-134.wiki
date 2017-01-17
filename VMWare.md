@@ -28,3 +28,5 @@ Once the workstation is open find your VMWare disk file after clicking the open 
 ![This allows you to change the allocated memory your VM can operate with, as well as other settings. ](http://www.techulator.com/attachments/Resources/5081-14738-VMWare-Workstation-options.png)
 
 From here clicking upon the memory section will allow you to update the RAM allocated to your machine. Once you have finalized the settings you wish for you VM to operate with you can simply click the power up your virtual machine button and have full access to an android operating system. 
+
+![Happy android use!](http://www.vladan.fr/wp-content/uploads/images/Android-kitkat.jpg)
