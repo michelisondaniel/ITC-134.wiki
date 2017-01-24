@@ -18,4 +18,7 @@ Welcome to the ITC-134 wiki!
 
 [[VMWare]]
 
+[[Git CMD]]
+
+
 
