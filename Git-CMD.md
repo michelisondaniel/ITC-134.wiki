@@ -15,6 +15,5 @@ git echo "this will be the text for my file" >> and_this_is_the_file_name.txt
 git help
 
 git config --global user.name michelisondaniel
-git config --global user.email "thisismyemail@address
 
-should be in there now.
+git config --global user.email "thisismyemail@address
