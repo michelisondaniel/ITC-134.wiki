@@ -16,4 +16,4 @@ git help
 
 git config --global user.name michelisondaniel
 
-git config --global user.email "thisismyemail@address
+git config --global user.email thisismyemail@address
