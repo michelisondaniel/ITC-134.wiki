@@ -1,4 +1,4 @@
-# Operating Systems History
+## Operating Systems History
 
    * 1948 The Machester Automatic Data Machine was constructed
    * IBM did the OS 360
@@ -13,7 +13,7 @@ develop a more keen and intuitve user interface for us to experience. In doing s
 and programmers have hidden themselves behind tablets and cpu's to a point where recognize the feats 
 they have accomplished is far beyond appreciated. 
 
-# The Internet
+## The History of the Internet
 
 Batch Processing was the beginning of the Internet, it could process and move one batch at a time, clump of information. 
 This lead to time sharing which allowed for one cpu to give usage to multiple users. 
